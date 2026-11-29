@@ -2676,5 +2676,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "william-douet@regionales-2015"
+  },
+  {
+    "date": "2026-11-29",
+    "signature": "section|Municipales 1965|T1|Port-Neuf",
+    "niveau": "section",
+    "niveau_publie": "section",
+    "truncation_step": 1,
+    "election": "Municipales 1965",
+    "tour": "T1",
+    "bureau": null,
+    "section": "Port-Neuf",
+    "quartier": "Port-Neuf",
+    "subtype": null,
+    "candidat": null
   }
 ]
