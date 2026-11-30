@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "niveau": "section",
   "niveau_publie": "section",
-  "election": "Municipales 1965",
-  "tour": "T1",
+  "election": "Législatives 1958",
+  "tour": "T2",
   "bureau": null,
-  "quartier": "Port-Neuf",
+  "quartier": "Centre-ville",
   "canton": null,
-  "section": "Port-Neuf",
+  "section": "Valin",
   "subtype": null,
   "candidat": null,
-  "signature": "section|Municipales 1965|T1|Port-Neuf",
-  "chars": 248,
-  "generated_at": "2026-11-29T07:13:57.122Z"
+  "signature": "section|Législatives 1958|T2|Valin",
+  "chars": 280,
+  "generated_at": "2026-11-30T07:13:57.589Z"
 }

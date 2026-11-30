@@ -2690,5 +2690,19 @@
     "quartier": "Port-Neuf",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-11-30",
+    "signature": "section|Législatives 1958|T2|Valin",
+    "niveau": "section",
+    "niveau_publie": "section",
+    "truncation_step": 1,
+    "election": "Législatives 1958",
+    "tour": "T2",
+    "bureau": null,
+    "section": "Valin",
+    "quartier": "Centre-ville",
+    "subtype": null,
+    "candidat": null
   }
 ]
