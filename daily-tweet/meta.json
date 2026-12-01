@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-30",
-  "niveau": "section",
-  "niveau_publie": "section",
-  "election": "Législatives 1958",
-  "tour": "T2",
-  "bureau": null,
-  "quartier": "Centre-ville",
+  "date": "2026-12-01",
+  "niveau": "bureau",
+  "niveau_publie": "bureau",
+  "election": "Régionales 2004",
+  "tour": "T1",
+  "bureau": "0046",
+  "quartier": "Saint-Éloi",
   "canton": null,
-  "section": "Valin",
+  "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "section|Législatives 1958|T2|Valin",
-  "chars": 280,
-  "generated_at": "2026-11-30T07:13:57.589Z"
+  "signature": "bureau|Régionales 2004|T1|0046",
+  "chars": 261,
+  "generated_at": "2026-12-01T07:13:53.892Z"
 }
