@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-👤 Le 5 mai 1974, pour la présidentielle (1er tour), Jacques Chaban-Delmas (UDR) a obtenu 15,2 % à La Rochelle. 📍 Meilleur score dans le bureau n°32 · Vieux-port ouest dans le Centre-ville.
+👤 Le 21 avril 2002, pour la présidentielle (1er tour), Lionel Jospin (PS) arrive en tête avec 27,2 % dans le bureau n°12 · Bâtiment Lincoln à Mireuil.
 
-Détails sur https://larochellevote.fr/LRVcarte.html#election=Pr%C3%A9sidentielle+1974&tour=T1&selection=jacques-chaban-delmas%40presidentielle-1974
+Les résultats de ce bureau, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=Pr%C3%A9sidentielle+2002&tour=T1&bureau=0012

@@ -2721,16 +2721,16 @@
   },
   {
     "date": "2026-12-02",
-    "signature": "carte|Présidentielle 1974|T1|cand:jacques-chaban-delmas@presidentielle-1974",
-    "niveau": "carte",
-    "niveau_publie": "carte",
-    "truncation_step": 2,
-    "election": "Présidentielle 1974",
+    "signature": "bureau|Présidentielle 2002|T1|0012",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Présidentielle 2002",
     "tour": "T1",
-    "bureau": null,
+    "bureau": "0012",
     "section": null,
-    "quartier": null,
-    "subtype": "candidat",
-    "candidat": "jacques-chaban-delmas@presidentielle-1974"
+    "quartier": "Mireuil",
+    "subtype": null,
+    "candidat": null
   }
 ]
