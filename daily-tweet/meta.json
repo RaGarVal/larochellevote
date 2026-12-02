@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-01",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Régionales 2004",
+  "date": "2026-12-02",
+  "niveau": "carte",
+  "niveau_publie": "carte",
+  "election": "Présidentielle 1974",
   "tour": "T1",
-  "bureau": "0046",
-  "quartier": "Saint-Éloi",
+  "bureau": null,
+  "quartier": null,
   "canton": null,
   "section": null,
-  "subtype": null,
-  "candidat": null,
-  "signature": "bureau|Régionales 2004|T1|0046",
-  "chars": 261,
-  "generated_at": "2026-12-01T07:13:53.892Z"
+  "subtype": "candidat",
+  "candidat": "jacques-chaban-delmas@presidentielle-1974",
+  "signature": "carte|Présidentielle 1974|T1|cand:jacques-chaban-delmas@presidentielle-1974",
+  "chars": 268,
+  "generated_at": "2026-12-02T04:22:14.357Z"
 }
