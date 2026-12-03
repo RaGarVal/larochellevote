@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-02",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Présidentielle 2002",
+  "date": "2026-12-03",
+  "niveau": "quartier",
+  "niveau_publie": "quartier",
+  "election": "Municipales 1965",
   "tour": "T1",
-  "bureau": "0012",
-  "quartier": "Mireuil",
+  "bureau": null,
+  "quartier": "Lafond",
   "canton": null,
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "bureau|Présidentielle 2002|T1|0012",
-  "chars": 269,
-  "generated_at": "2026-12-02T07:14:01.530Z"
+  "signature": "quartier|Municipales 1965|T1|Lafond",
+  "chars": 245,
+  "generated_at": "2026-12-03T07:13:55.397Z"
 }
