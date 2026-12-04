@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-03",
-  "niveau": "quartier",
-  "niveau_publie": "quartier",
-  "election": "Municipales 1965",
-  "tour": "T1",
-  "bureau": null,
+  "date": "2026-12-04",
+  "niveau": "bureau",
+  "niveau_publie": "bureau",
+  "election": "Municipales 1989",
+  "tour": "TU",
+  "bureau": "0026",
   "quartier": "Lafond",
   "canton": null,
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "quartier|Municipales 1965|T1|Lafond",
-  "chars": 245,
-  "generated_at": "2026-12-03T07:13:55.397Z"
+  "signature": "bureau|Municipales 1989|TU|0026",
+  "chars": 255,
+  "generated_at": "2026-12-04T07:13:53.021Z"
 }

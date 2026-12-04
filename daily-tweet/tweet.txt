@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🏙️ Le 14 mars 1965, pour les municipales (1er tour), Léon Belly (PCF) arrive en tête avec 41,4 % dans le quartier de Lafond.
+🏙️ Le 12 mars 1989, pour les municipales, Michel Crépeau (MRG) arrive en tête avec 46,2 % dans le bureau n°26 · Champs-de-Mars à Lafond.
 
-Les résultats de ce quartier, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=Municipales+1965&tour=T1&quartier=Lafond
+Les résultats de ce bureau, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=Municipales+1989&bureau=0026
