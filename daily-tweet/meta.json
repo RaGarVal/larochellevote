@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Municipales 1989",
-  "tour": "TU",
-  "bureau": "0026",
-  "quartier": "Lafond",
+  "date": "2026-12-05",
+  "niveau": "carte",
+  "niveau_publie": "carte",
+  "election": "Présidentielle 1965",
+  "tour": "T1",
+  "bureau": null,
+  "quartier": null,
   "canton": null,
   "section": null,
-  "subtype": null,
-  "candidat": null,
-  "signature": "bureau|Municipales 1989|TU|0026",
-  "chars": 255,
-  "generated_at": "2026-12-04T07:13:53.021Z"
+  "subtype": "candidat",
+  "candidat": "jean-lecanuet@presidentielle-1965",
+  "signature": "carte|Présidentielle 1965|T1|cand:jean-lecanuet@presidentielle-1965",
+  "chars": 262,
+  "generated_at": "2026-12-05T07:13:54.156Z"
 }
