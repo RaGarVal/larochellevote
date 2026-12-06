@@ -2774,5 +2774,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "jean-lecanuet@presidentielle-1965"
+  },
+  {
+    "date": "2026-12-06",
+    "signature": "carte|Régionales 2015|T1|cand:jacques-colombier@regionales-2015",
+    "niveau": "carte",
+    "niveau_publie": "carte",
+    "truncation_step": 2,
+    "election": "Régionales 2015",
+    "tour": "T1",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": "candidat",
+    "candidat": "jacques-colombier@regionales-2015"
   }
 ]

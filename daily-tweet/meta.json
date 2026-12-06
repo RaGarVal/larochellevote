@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "niveau": "carte",
   "niveau_publie": "carte",
-  "election": "Présidentielle 1965",
+  "election": "Régionales 2015",
   "tour": "T1",
   "bureau": null,
   "quartier": null,
   "canton": null,
   "section": null,
   "subtype": "candidat",
-  "candidat": "jean-lecanuet@presidentielle-1965",
-  "signature": "carte|Présidentielle 1965|T1|cand:jean-lecanuet@presidentielle-1965",
-  "chars": 262,
-  "generated_at": "2026-12-05T07:13:54.156Z"
+  "candidat": "jacques-colombier@regionales-2015",
+  "signature": "carte|Régionales 2015|T1|cand:jacques-colombier@regionales-2015",
+  "chars": 268,
+  "generated_at": "2026-12-06T07:13:52.236Z"
 }
