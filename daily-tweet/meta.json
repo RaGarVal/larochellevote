@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-06",
-  "niveau": "carte",
-  "niveau_publie": "carte",
-  "election": "Régionales 2015",
+  "date": "2026-12-07",
+  "niveau": "section",
+  "niveau_publie": "section",
+  "election": "Présidentielle 1974",
   "tour": "T1",
   "bureau": null,
-  "quartier": null,
+  "quartier": "Mireuil",
   "canton": null,
-  "section": null,
-  "subtype": "candidat",
-  "candidat": "jacques-colombier@regionales-2015",
-  "signature": "carte|Régionales 2015|T1|cand:jacques-colombier@regionales-2015",
-  "chars": 268,
-  "generated_at": "2026-12-06T07:13:52.236Z"
+  "section": "Mireuil-II",
+  "subtype": null,
+  "candidat": null,
+  "signature": "section|Présidentielle 1974|T1|Mireuil-II",
+  "chars": 257,
+  "generated_at": "2026-12-07T07:13:54.670Z"
 }

@@ -2788,5 +2788,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "jacques-colombier@regionales-2015"
+  },
+  {
+    "date": "2026-12-07",
+    "signature": "section|Présidentielle 1974|T1|Mireuil-II",
+    "niveau": "section",
+    "niveau_publie": "section",
+    "truncation_step": 1,
+    "election": "Présidentielle 1974",
+    "tour": "T1",
+    "bureau": null,
+    "section": "Mireuil-II",
+    "quartier": "Mireuil",
+    "subtype": null,
+    "candidat": null
   }
 ]
