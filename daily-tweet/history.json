@@ -2802,5 +2802,19 @@
     "quartier": "Mireuil",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-08",
+    "signature": "bureau|Législatives 2022|T1|0033",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 2,
+    "election": "Législatives 2022",
+    "tour": "T1",
+    "bureau": "0033",
+    "section": null,
+    "quartier": "Centre-ville",
+    "subtype": null,
+    "candidat": null
   }
 ]
