@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
-  "niveau": "carte",
-  "niveau_publie": "carte",
-  "election": "Municipales 2014",
+  "date": "2026-12-10",
+  "niveau": "section",
+  "niveau_publie": "section",
+  "election": "Législatives 1962",
   "tour": "T1",
   "bureau": null,
-  "quartier": null,
+  "quartier": "Laleu/La Pallice",
   "canton": null,
-  "section": null,
-  "subtype": "candidat",
-  "candidat": "anne-laure-jaumouille@municipales-2014",
-  "signature": "carte|Municipales 2014|T1|cand:anne-laure-jaumouille@municipales-2014",
-  "chars": 273,
-  "generated_at": "2026-12-09T07:13:54.115Z"
+  "section": "Laleu",
+  "subtype": null,
+  "candidat": null,
+  "signature": "section|Législatives 1962|T1|Laleu",
+  "chars": 276,
+  "generated_at": "2026-12-10T07:13:56.789Z"
 }

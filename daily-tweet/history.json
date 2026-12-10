@@ -2830,5 +2830,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "anne-laure-jaumouille@municipales-2014"
+  },
+  {
+    "date": "2026-12-10",
+    "signature": "section|Législatives 1962|T1|Laleu",
+    "niveau": "section",
+    "niveau_publie": "section",
+    "truncation_step": 1,
+    "election": "Législatives 1962",
+    "tour": "T1",
+    "bureau": null,
+    "section": "Laleu",
+    "quartier": "Laleu/La Pallice",
+    "subtype": null,
+    "candidat": null
   }
 ]
