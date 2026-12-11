@@ -2844,5 +2844,19 @@
     "quartier": "Laleu/La Pallice",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-11",
+    "signature": "bureau|Législatives 2024|T1|0020",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Législatives 2024",
+    "tour": "T1",
+    "bureau": "0020",
+    "section": null,
+    "quartier": "Fétilly",
+    "subtype": null,
+    "candidat": null
   }
 ]
