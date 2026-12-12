@@ -1,16 +1,16 @@
 {
   "date": "2026-12-12",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Présidentielle 2017",
-  "tour": "T1",
-  "bureau": "0022",
-  "quartier": "La Genette",
+  "niveau": "carte",
+  "niveau_publie": "carte",
+  "election": "Européennes 2009",
+  "tour": "TU",
+  "bureau": null,
+  "quartier": null,
   "canton": null,
   "section": null,
-  "subtype": null,
-  "candidat": null,
-  "signature": "bureau|Présidentielle 2017|T1|0022",
-  "chars": 265,
-  "generated_at": "2026-12-12T00:28:34.214Z"
+  "subtype": "candidat",
+  "candidat": "bernadette-vergnaud@europeennes-2009",
+  "signature": "carte|Européennes 2009|TU|cand:bernadette-vergnaud@europeennes-2009",
+  "chars": 250,
+  "generated_at": "2026-12-12T07:15:28.077Z"
 }
