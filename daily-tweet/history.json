@@ -2858,5 +2858,19 @@
     "quartier": "Laleu/La Pallice",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-12",
+    "signature": "bureau|Présidentielle 2017|T1|0022",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Présidentielle 2017",
+    "tour": "T1",
+    "bureau": "0022",
+    "section": null,
+    "quartier": "La Genette",
+    "subtype": null,
+    "candidat": null
   }
 ]

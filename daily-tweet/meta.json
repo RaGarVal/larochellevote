@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "niveau": "bureau",
   "niveau_publie": "bureau",
-  "election": "Régionales 1992",
-  "tour": "TU",
-  "bureau": "0008",
-  "quartier": "Laleu/La Pallice",
+  "election": "Présidentielle 2017",
+  "tour": "T1",
+  "bureau": "0022",
+  "quartier": "La Genette",
   "canton": null,
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "bureau|Régionales 1992|TU|0008",
+  "signature": "bureau|Présidentielle 2017|T1|0022",
   "chars": 265,
-  "generated_at": "2026-12-11T07:13:55.934Z"
+  "generated_at": "2026-12-12T00:28:34.214Z"
 }
