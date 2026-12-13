@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "niveau": "carte",
   "niveau_publie": "carte",
-  "election": "Européennes 2009",
-  "tour": "TU",
+  "election": "Régionales 2015",
+  "tour": "T2",
   "bureau": null,
   "quartier": null,
   "canton": null,
   "section": null,
   "subtype": "candidat",
-  "candidat": "bernadette-vergnaud@europeennes-2009",
-  "signature": "carte|Européennes 2009|TU|cand:bernadette-vergnaud@europeennes-2009",
-  "chars": 250,
-  "generated_at": "2026-12-12T07:15:28.077Z"
+  "candidat": "virginie-calmels@regionales-2015",
+  "signature": "carte|Régionales 2015|T2|cand:virginie-calmels@regionales-2015",
+  "chars": 268,
+  "generated_at": "2026-12-13T07:15:29.437Z"
 }

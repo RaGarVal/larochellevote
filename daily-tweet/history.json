@@ -2872,5 +2872,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "bernadette-vergnaud@europeennes-2009"
+  },
+  {
+    "date": "2026-12-13",
+    "signature": "carte|Régionales 2015|T2|cand:virginie-calmels@regionales-2015",
+    "niveau": "carte",
+    "niveau_publie": "carte",
+    "truncation_step": 2,
+    "election": "Régionales 2015",
+    "tour": "T2",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": "candidat",
+    "candidat": "virginie-calmels@regionales-2015"
   }
 ]
