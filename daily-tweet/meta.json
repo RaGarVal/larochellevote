@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "niveau": "carte",
   "niveau_publie": "carte",
-  "election": "Régionales 2015",
-  "tour": "T2",
+  "election": "Européennes 1989",
+  "tour": "TU",
   "bureau": null,
   "quartier": null,
   "canton": null,
   "section": null,
   "subtype": "candidat",
-  "candidat": "virginie-calmels@regionales-2015",
-  "signature": "carte|Régionales 2015|T2|cand:virginie-calmels@regionales-2015",
-  "chars": 268,
-  "generated_at": "2026-12-13T07:15:29.437Z"
+  "candidat": "joyeux@europeennes-1989",
+  "signature": "carte|Européennes 1989|TU|cand:joyeux@europeennes-1989",
+  "chars": 251,
+  "generated_at": "2026-12-14T07:13:51.759Z"
 }
