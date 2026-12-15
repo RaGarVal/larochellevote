@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-14",
-  "niveau": "carte",
-  "niveau_publie": "carte",
-  "election": "Européennes 1989",
-  "tour": "TU",
+  "date": "2026-12-15",
+  "niveau": "canton",
+  "niveau_publie": "canton",
+  "election": "Présidentielle 1995",
+  "tour": "T1",
   "bureau": null,
   "quartier": null,
-  "canton": null,
+  "canton": "2",
   "section": null,
-  "subtype": "candidat",
-  "candidat": "joyeux@europeennes-1989",
-  "signature": "carte|Européennes 1989|TU|cand:joyeux@europeennes-1989",
-  "chars": 251,
-  "generated_at": "2026-12-14T07:13:51.759Z"
+  "subtype": null,
+  "candidat": null,
+  "signature": "canton|Présidentielle 1995|T1|2",
+  "chars": 252,
+  "generated_at": "2026-12-15T03:33:08.575Z"
 }

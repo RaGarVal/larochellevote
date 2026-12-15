@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🇪🇺 Le 18 juin 1989, pour les européennes, Henri Joyeux (LA) a obtenu 0,7 % à La Rochelle. 📍 Meilleur score dans le bureau n°25 · Oratoire–Notre-Dame dans le Centre-ville.
+👤 Le 23 avril 1995, pour la présidentielle (1er tour), Lionel Jospin (PS) arrive en tête avec 26,2 % dans le canton de La Rochelle-2.
 
-Détails sur https://larochellevote.fr/LRVcarte.html#election=Europ%C3%A9ennes+1989&selection=joyeux%40europeennes-1989
+Les résultats de ce canton, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=Pr%C3%A9sidentielle+1995&tour=T1&canton=2

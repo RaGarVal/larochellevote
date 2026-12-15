@@ -2900,5 +2900,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "joyeux@europeennes-1989"
+  },
+  {
+    "date": "2026-12-15",
+    "signature": "canton|Présidentielle 1995|T1|2",
+    "niveau": "canton",
+    "niveau_publie": "canton",
+    "truncation_step": 1,
+    "election": "Présidentielle 1995",
+    "tour": "T1",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": null,
+    "candidat": null
   }
 ]
