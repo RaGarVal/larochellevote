@@ -2914,5 +2914,19 @@
     "quartier": "La Genette",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-16",
+    "signature": "carte|Européennes 2019|TU|cand:yannick-jadot@europeennes-2019",
+    "niveau": "carte",
+    "niveau_publie": "carte",
+    "truncation_step": 2,
+    "election": "Européennes 2019",
+    "tour": "TU",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": "candidat",
+    "candidat": "yannick-jadot@europeennes-2019"
   }
 ]
