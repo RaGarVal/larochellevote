@@ -1,16 +1,16 @@
 {
   "date": "2026-12-16",
-  "niveau": "carte",
-  "niveau_publie": "carte",
-  "election": "Européennes 2019",
-  "tour": "TU",
-  "bureau": null,
-  "quartier": null,
+  "niveau": "bureau",
+  "niveau_publie": "bureau",
+  "election": "Municipales 2014",
+  "tour": "T1",
+  "bureau": "0038",
+  "quartier": "Tasdon",
   "canton": null,
   "section": null,
-  "subtype": "candidat",
-  "candidat": "yannick-jadot@europeennes-2019",
-  "signature": "carte|Européennes 2019|TU|cand:yannick-jadot@europeennes-2019",
-  "chars": 254,
-  "generated_at": "2026-12-16T02:55:30.654Z"
+  "subtype": null,
+  "candidat": null,
+  "signature": "bureau|Municipales 2014|T1|0038",
+  "chars": 274,
+  "generated_at": "2026-12-16T07:13:50.464Z"
 }
