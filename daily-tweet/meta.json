@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-16",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Municipales 2014",
+  "date": "2026-12-17",
+  "niveau": "carte",
+  "niveau_publie": "carte",
+  "election": "Présidentielle 1974",
   "tour": "T1",
-  "bureau": "0038",
-  "quartier": "Tasdon",
+  "bureau": null,
+  "quartier": null,
   "canton": null,
   "section": null,
-  "subtype": null,
-  "candidat": null,
-  "signature": "bureau|Municipales 2014|T1|0038",
-  "chars": 274,
-  "generated_at": "2026-12-16T07:13:50.464Z"
+  "subtype": "candidat",
+  "candidat": "francois-mitterrand@presidentielle-1974",
+  "signature": "carte|Présidentielle 1974|T1|cand:francois-mitterrand@presidentielle-1974",
+  "chars": 275,
+  "generated_at": "2026-12-17T07:13:57.356Z"
 }

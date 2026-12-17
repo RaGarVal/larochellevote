@@ -2928,5 +2928,19 @@
     "quartier": "Tasdon",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-17",
+    "signature": "carte|Présidentielle 1974|T1|cand:francois-mitterrand@presidentielle-1974",
+    "niveau": "carte",
+    "niveau_publie": "carte",
+    "truncation_step": 2,
+    "election": "Présidentielle 1974",
+    "tour": "T1",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": "candidat",
+    "candidat": "francois-mitterrand@presidentielle-1974"
   }
 ]
