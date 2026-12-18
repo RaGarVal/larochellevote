@@ -2942,5 +2942,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "francois-mitterrand@presidentielle-1974"
+  },
+  {
+    "date": "2026-12-18",
+    "signature": "bureau|Législatives 2002|T1|0005",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Législatives 2002",
+    "tour": "T1",
+    "bureau": "0005",
+    "section": null,
+    "quartier": "Port-Neuf",
+    "subtype": null,
+    "candidat": null
   }
 ]
