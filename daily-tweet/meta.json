@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-18",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Législatives 2002",
-  "tour": "T1",
-  "bureau": "0005",
-  "quartier": "Port-Neuf",
-  "canton": null,
+  "date": "2026-12-19",
+  "niveau": "canton",
+  "niveau_publie": "global",
+  "election": "Présidentielle 1965",
+  "tour": "T2",
+  "bureau": null,
+  "quartier": null,
+  "canton": "3",
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "bureau|Législatives 2002|T1|0005",
-  "chars": 269,
-  "generated_at": "2026-12-18T07:15:32.672Z"
+  "signature": "canton|Présidentielle 1965|T2|3",
+  "chars": 259,
+  "generated_at": "2026-12-19T07:13:58.670Z"
 }
