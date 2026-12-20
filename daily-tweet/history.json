@@ -2970,5 +2970,19 @@
     "quartier": null,
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-20",
+    "signature": "bureau|Législatives 2012|T1|0045",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Législatives 2012",
+    "tour": "T1",
+    "bureau": "0045",
+    "section": null,
+    "quartier": "Saint-Éloi",
+    "subtype": null,
+    "candidat": null
   }
 ]

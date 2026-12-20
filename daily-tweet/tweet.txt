@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🎂 Il y a 61 ans aujourd'hui, pour la présidentielle 1965 (2e tour), Charles de Gaulle (UNR-UDT) arrivait en tête avec 51,5 % à La Rochelle.
+🏛️ Le 10 juin 2012, pour les législatives (1er tour), Olivier Falorni (DVG) arrive en tête avec 31,5 % dans le bureau n°45 · Églantiers–Ardennes à Saint-Éloi.
 
-Les résultats de ce scrutin, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=Pr%C3%A9sidentielle+1965&tour=T2&tab=global
+Les résultats de ce bureau, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=L%C3%A9gislatives+2012&tour=T1&bureau=0045
