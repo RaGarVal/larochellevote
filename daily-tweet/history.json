@@ -2984,5 +2984,19 @@
     "quartier": "Saint-Éloi",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-21",
+    "signature": "bureau|Municipales 2026|T1|0049",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 2,
+    "election": "Municipales 2026",
+    "tour": "T1",
+    "bureau": "0049",
+    "section": null,
+    "quartier": "Villeneuve-les-Salines",
+    "subtype": null,
+    "candidat": null
   }
 ]
