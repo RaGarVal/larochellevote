@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-21",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Municipales 2026",
-  "tour": "T1",
-  "bureau": "0049",
+  "date": "2026-12-22",
+  "niveau": "quartier",
+  "niveau_publie": "quartier",
+  "election": "Européennes 2004",
+  "tour": "TU",
+  "bureau": null,
   "quartier": "Villeneuve-les-Salines",
   "canton": null,
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "bureau|Municipales 2026|T1|0049",
-  "chars": 244,
-  "generated_at": "2026-12-21T07:14:00.473Z"
+  "signature": "quartier|Européennes 2004|TU|Villeneuve-les-Salines",
+  "chars": 256,
+  "generated_at": "2026-12-22T07:14:02.210Z"
 }
