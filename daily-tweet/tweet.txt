@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🇪🇺 Le 13 juin 2004, pour les européennes, Bernard Poignant (PS) arrive en tête avec 44,0 % dans le quartier de Villeneuve-les-Salines.
+🏙️ Le 6 décembre 2015, pour les régionales (1er tour), Alain Rousset (PS) arrive en tête avec 34,0 % dans le quartier de Mireuil.
 
-Les résultats de ce quartier, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=Europ%C3%A9ennes+2004&quartier=Villeneuve-les-Salines
+Les résultats de ce quartier, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=R%C3%A9gionales+2015&tour=T1&quartier=Mireuil

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "niveau": "quartier",
   "niveau_publie": "quartier",
-  "election": "Européennes 2004",
-  "tour": "TU",
+  "election": "Régionales 2015",
+  "tour": "T1",
   "bureau": null,
-  "quartier": "Villeneuve-les-Salines",
+  "quartier": "Mireuil",
   "canton": null,
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "quartier|Européennes 2004|TU|Villeneuve-les-Salines",
-  "chars": 256,
-  "generated_at": "2026-12-22T07:14:02.210Z"
+  "signature": "quartier|Régionales 2015|T1|Mireuil",
+  "chars": 250,
+  "generated_at": "2026-12-23T07:13:51.455Z"
 }

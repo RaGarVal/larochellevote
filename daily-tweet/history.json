@@ -3012,5 +3012,19 @@
     "quartier": "Villeneuve-les-Salines",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-23",
+    "signature": "quartier|Régionales 2015|T1|Mireuil",
+    "niveau": "quartier",
+    "niveau_publie": "quartier",
+    "truncation_step": 1,
+    "election": "Régionales 2015",
+    "tour": "T1",
+    "bureau": null,
+    "section": null,
+    "quartier": "Mireuil",
+    "subtype": null,
+    "candidat": null
   }
 ]
