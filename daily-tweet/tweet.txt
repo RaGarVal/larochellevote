@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🏙️ Le 6 décembre 2015, pour les régionales (1er tour), Alain Rousset (PS) arrive en tête avec 34,0 % dans le quartier de Mireuil.
+🏙️ Le 14 mars 1965, pour les municipales (1er tour), André Salardaine (UNR-UDT) arrive en tête avec 41,6 % dans la section Cognehors–Vélodrôme.
 
-Les résultats de ce quartier, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=R%C3%A9gionales+2015&tour=T1&quartier=Mireuil
+Les résultats de cette section, et toutes les autres, sur https://larochellevote.fr/LRVcarte.html#election=Municipales+1965&tour=T1&section=Lafond

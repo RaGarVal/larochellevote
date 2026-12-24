@@ -3026,5 +3026,19 @@
     "quartier": "Mireuil",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-24",
+    "signature": "section|Municipales 1965|T1|Lafond",
+    "niveau": "section",
+    "niveau_publie": "section",
+    "truncation_step": 1,
+    "election": "Municipales 1965",
+    "tour": "T1",
+    "bureau": null,
+    "section": "Lafond",
+    "quartier": "Lafond",
+    "subtype": null,
+    "candidat": null
   }
 ]

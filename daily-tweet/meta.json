@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
-  "niveau": "quartier",
-  "niveau_publie": "quartier",
-  "election": "Régionales 2015",
+  "date": "2026-12-24",
+  "niveau": "section",
+  "niveau_publie": "section",
+  "election": "Municipales 1965",
   "tour": "T1",
   "bureau": null,
-  "quartier": "Mireuil",
+  "quartier": "Lafond",
   "canton": null,
-  "section": null,
+  "section": "Lafond",
   "subtype": null,
   "candidat": null,
-  "signature": "quartier|Régionales 2015|T1|Mireuil",
-  "chars": 250,
-  "generated_at": "2026-12-23T07:13:51.455Z"
+  "signature": "section|Municipales 1965|T1|Lafond",
+  "chars": 268,
+  "generated_at": "2026-12-24T07:14:04.356Z"
 }
