@@ -3040,5 +3040,19 @@
     "quartier": "Lafond",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-25",
+    "signature": "carte|Régionales 2021|T1|cand:edwige-diaz@regionales-2021",
+    "niveau": "carte",
+    "niveau_publie": "carte",
+    "truncation_step": 2,
+    "election": "Régionales 2021",
+    "tour": "T1",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": "candidat",
+    "candidat": "edwige-diaz@regionales-2021"
   }
 ]
