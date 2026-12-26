@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-25",
-  "niveau": "carte",
-  "niveau_publie": "carte",
-  "election": "Régionales 2021",
+  "date": "2026-12-26",
+  "niveau": "canton",
+  "niveau_publie": "canton",
+  "election": "Cantonales 1992",
   "tour": "T1",
   "bureau": null,
   "quartier": null,
-  "canton": null,
+  "canton": "1",
   "section": null,
-  "subtype": "candidat",
-  "candidat": "edwige-diaz@regionales-2021",
-  "signature": "carte|Régionales 2021|T1|cand:edwige-diaz@regionales-2021",
-  "chars": 242,
-  "generated_at": "2026-12-25T07:13:57.778Z"
+  "subtype": null,
+  "candidat": null,
+  "signature": "canton|Cantonales 1992|T1|1",
+  "chars": 251,
+  "generated_at": "2026-12-26T07:14:12.494Z"
 }

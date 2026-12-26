@@ -3054,5 +3054,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "edwige-diaz@regionales-2021"
+  },
+  {
+    "date": "2026-12-26",
+    "signature": "canton|Cantonales 1992|T1|1",
+    "niveau": "canton",
+    "niveau_publie": "canton",
+    "truncation_step": 1,
+    "election": "Cantonales 1992",
+    "tour": "T1",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": null,
+    "candidat": null
   }
 ]
