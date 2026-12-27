@@ -3068,5 +3068,19 @@
     "quartier": null,
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-27",
+    "signature": "bureau|Régionales 2015|T1|0029",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 2,
+    "election": "Régionales 2015",
+    "tour": "T1",
+    "bureau": "0029",
+    "section": null,
+    "quartier": "Centre-ville",
+    "subtype": null,
+    "candidat": null
   }
 ]

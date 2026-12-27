@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26",
-  "niveau": "canton",
-  "niveau_publie": "canton",
-  "election": "Cantonales 1992",
+  "date": "2026-12-27",
+  "niveau": "bureau",
+  "niveau_publie": "bureau",
+  "election": "Régionales 2015",
   "tour": "T1",
-  "bureau": null,
-  "quartier": null,
-  "canton": "1",
+  "bureau": "0029",
+  "quartier": "Centre-ville",
+  "canton": null,
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "canton|Cantonales 1992|T1|1",
-  "chars": 251,
-  "generated_at": "2026-12-26T07:14:12.494Z"
+  "signature": "bureau|Régionales 2015|T1|0029",
+  "chars": 243,
+  "generated_at": "2026-12-27T07:13:58.348Z"
 }
