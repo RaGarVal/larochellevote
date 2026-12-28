@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🏙️ Le 6 décembre 2015, pour les régionales (1er tour), Alain Rousset (PS) arrive en tête avec 36,0 % dans le bureau n°29 · Oratoire–Notre-Dame dans le Centre-ville.
+🏙️ Le 6 mars 1983, pour les municipales, Jean Harel (RPR) a obtenu 44,0 % à La Rochelle. 📍 Meilleur score dans le bureau n°12 · Coligny–Sécurité-Sociale à La Genette.
 
-Détails sur https://larochellevote.fr/LRVcarte.html#election=R%C3%A9gionales+2015&tour=T1&bureau=0029
+Détails sur https://larochellevote.fr/LRVcarte.html#election=Municipales+1983&selection=jean-harel%40municipales-1983
