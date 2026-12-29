@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🏙️ Le 6 mars 1983, pour les municipales, Jean Harel (RPR) a obtenu 44,0 % à La Rochelle. 📍 Meilleur score dans le bureau n°12 · Coligny–Sécurité-Sociale à La Genette.
+🏛️ Le 9 juin 2002, pour les législatives (1er tour), Maxime Bono (PS) arrive en tête avec 55,2 % dans le bureau n°48 · Condorcet à Villeneuve-les-Salines.
 
-Détails sur https://larochellevote.fr/LRVcarte.html#election=Municipales+1983&selection=jean-harel%40municipales-1983
+Les résultats de ce bureau, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=L%C3%A9gislatives+2002&tour=T1&bureau=0048

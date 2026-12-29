@@ -3096,5 +3096,19 @@
     "quartier": null,
     "subtype": "candidat",
     "candidat": "jean-harel@municipales-1983"
+  },
+  {
+    "date": "2026-12-29",
+    "signature": "bureau|Législatives 2002|T1|0048",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Législatives 2002",
+    "tour": "T1",
+    "bureau": "0048",
+    "section": null,
+    "quartier": "Villeneuve-les-Salines",
+    "subtype": null,
+    "candidat": null
   }
 ]
