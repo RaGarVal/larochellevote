@@ -3110,5 +3110,19 @@
     "quartier": "Villeneuve-les-Salines",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-30",
+    "signature": "canton|Référendum 2000|TU|2",
+    "niveau": "canton",
+    "niveau_publie": "canton",
+    "truncation_step": 1,
+    "election": "Référendum 2000",
+    "tour": "TU",
+    "bureau": null,
+    "section": null,
+    "quartier": null,
+    "subtype": null,
+    "candidat": null
   }
 ]

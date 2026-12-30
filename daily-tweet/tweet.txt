@@ -1,5 +1,5 @@
 📊 La Rochelle Vote — La donnée du jour
 
-🏛️ Le 9 juin 2002, pour les législatives (1er tour), Maxime Bono (PS) arrive en tête avec 55,2 % dans le bureau n°48 · Condorcet à Villeneuve-les-Salines.
+🗳️ Le 24 septembre 2000, pour le référendum, le Oui est arrivé en tête avec 74,4 % dans le canton de La Rochelle-2.
 
-Les résultats de ce bureau, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=L%C3%A9gislatives+2002&tour=T1&bureau=0048
+Les résultats de ce canton, et tous les autres, sur https://larochellevote.fr/LRVcarte.html#election=R%C3%A9f%C3%A9rendum+2000&canton=2

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-29",
-  "niveau": "bureau",
-  "niveau_publie": "bureau",
-  "election": "Législatives 2002",
-  "tour": "T1",
-  "bureau": "0048",
-  "quartier": "Villeneuve-les-Salines",
-  "canton": null,
+  "date": "2026-12-30",
+  "niveau": "canton",
+  "niveau_publie": "canton",
+  "election": "Référendum 2000",
+  "tour": "TU",
+  "bureau": null,
+  "quartier": null,
+  "canton": "2",
   "section": null,
   "subtype": null,
   "candidat": null,
-  "signature": "bureau|Législatives 2002|T1|0048",
-  "chars": 273,
-  "generated_at": "2026-12-29T07:13:58.046Z"
+  "signature": "canton|Référendum 2000|TU|2",
+  "chars": 234,
+  "generated_at": "2026-12-30T07:13:58.587Z"
 }
