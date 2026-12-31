@@ -3124,5 +3124,19 @@
     "quartier": null,
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2026-12-31",
+    "signature": "section|Référendum avril 1962|TU|La Pallice",
+    "niveau": "section",
+    "niveau_publie": "section",
+    "truncation_step": 1,
+    "election": "Référendum avril 1962",
+    "tour": "TU",
+    "bureau": null,
+    "section": "La Pallice",
+    "quartier": "Laleu/La Pallice",
+    "subtype": null,
+    "candidat": null
   }
 ]

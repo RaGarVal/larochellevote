@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-30",
-  "niveau": "canton",
-  "niveau_publie": "canton",
-  "election": "Référendum 2000",
+  "date": "2026-12-31",
+  "niveau": "section",
+  "niveau_publie": "section",
+  "election": "Référendum avril 1962",
   "tour": "TU",
   "bureau": null,
-  "quartier": null,
-  "canton": "2",
-  "section": null,
+  "quartier": "Laleu/La Pallice",
+  "canton": null,
+  "section": "La Pallice",
   "subtype": null,
   "candidat": null,
-  "signature": "canton|Référendum 2000|TU|2",
-  "chars": 234,
-  "generated_at": "2026-12-30T07:13:58.587Z"
+  "signature": "section|Référendum avril 1962|TU|La Pallice",
+  "chars": 238,
+  "generated_at": "2026-12-31T07:14:12.057Z"
 }
