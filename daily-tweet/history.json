@@ -3152,5 +3152,19 @@
     "quartier": "Centre-ville",
     "subtype": null,
     "candidat": null
+  },
+  {
+    "date": "2027-01-02",
+    "signature": "bureau|Européennes 1984|TU|0039",
+    "niveau": "bureau",
+    "niveau_publie": "bureau",
+    "truncation_step": 1,
+    "election": "Européennes 1984",
+    "tour": "TU",
+    "bureau": "0039",
+    "section": null,
+    "quartier": "Tasdon/Les Minimes",
+    "subtype": null,
+    "candidat": null
   }
 ]
